@@ -15,7 +15,7 @@
     "react-markdown": "^4.1.0",
     "react-simple-tree-menu": "^1.1.4",
     "react-syntax-highlighter": "^11.0.2",
-    "storybook": "^1.0.0",
+    "storybook": "^10.2.0",
     "styled-components": "^4.3.2"
   },
   "devDependencies": {
